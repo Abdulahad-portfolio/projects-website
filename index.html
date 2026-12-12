@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>first-professinol-project</title>
+</head>
+
+<body>
+  <div id="main">
+    <button id="burger" type="button" aria-label="Menu" aria-expanded="false">
+      <i class="ri-menu-line"></i>
+    </button>
+    <div id="overlay"></div>
+
+    <aside id="slider">
+      <button class="togglebtn" type="button" title="Home" data-target="home" aria-current="page">
+        <i class="ri-layout-left-2-fill"></i>
+      </button>
+      <img src="src/assets/my web logo.png" alt="Logo" id="logo">
+      <nav id="menu">
+        <button class="menu-item active" type="button" title="Home" data-target="home" aria-current="page">
+          <i class="ri-home-5-line"></i><span class="label">Home</span>
+        </button>
+        <button class="menu-item" type="button" title="Services" data-target="services">
+          <i class="ri-tools-fill"></i><span class="label">Services</span>
+        </button>
+        <button class="menu-item" type="button" title="Portfolio" data-target="portfolio">
+          <i class="ri-briefcase-4-fill"></i><span class="label">Portfolio</span>
+        </button>
+        <button class="menu-item" type="button" title="About" data-target="about">
+          <i class="ri-info-card-fill"></i><span class="label">About</span>
+        </button>
+        <button class="menu-item" type="button" title="Contact" data-target="contact">
+          <i class="ri-phone-fill"></i><span class="label">Contact</span>
+        </button>
+      </nav>
+    </aside>
+
+    <main id="content">
+
+      <!-- ============ HOME (banner + profile) ============ -->
+      <!-- Banner image: neeche data-img="" mein image ka link daal do -->
+      <section class="section" id="home">
+        <div class="banner" data-img="">
+          <div class="banner-text">
+            <p class="banner-title">Websites built to bring you customers.</p>
+            <p class="banner-sub">Fast, mobile-friendly WordPress sites for small businesses, made in Faisalabad.</p>
+          </div>
+        </div>
+        <div class="profile-bar">
+          <!-- Profile picture: data-img="" mein link daal do -->
+          <div class="avatar" data-img="" role="img" aria-label="Photo of Abdulahad"></div>
+          <div class="profile-info">
+            <h1>Abdulahad</h1>
+            <p class="headline">WordPress Developer for Small Businesses | Fast, Mobile-First WordPress & Elementor
+              Websites</p>
+            <p class="location"><i class="ri-map-pin-line"></i>Faisalabad, Pakistan</p>
+          </div>
+          <div class="profile-actions">
+            <a class="btn btn-primary"
+              href="https://wa.me/923208208748?text=Hi%20Abdulahad%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20discuss%20a%20project."
+              target="_blank" rel="noopener"><i class="ri-whatsapp-line"></i>Hire me</a>
+            <a class="btn" href="#portfolio">See my work</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SERVICES (catalog) ============ -->
+      <!-- Har card ki image: data-img="" mein link daalo, warna icon dikhega.
+           Price badalna ho to <strong> ke andar badal do. -->
+      <section class="section" id="services">
+        <div class="section-inner">
+          <h2>Services</h2>
+          <p class="section-intro">Pick a service and message me on WhatsApp for an exact quote. Prices are in US
+            dollars and show a typical range.</p>
+          <div class="cards">
+
+            <article class="card">
+              <div class="card-img" data-img="src\assets\worrdpress.jpg"><i class="ri-wordpress-fill"></i></div>
+              <div class="card-body">
+                <h3>WordPress website</h3>
+                <p class="price"><span>Price range</span><strong>$80 – $350</strong></p>
+                <p class="tag"><i class="ri-price-tag-3-line"></i>Your exact price depends on the project. Message me
+                  for a quote.</p>
+                <a class="btn btn-primary"
+                  href="https://wa.me/923208208748?text=Hi%20Abdulahad%2C%20I%27m%20interested%20in%20a%20WordPress%20website.%20Can%20you%20give%20me%20a%20quote%3F"
+                  target="_blank" rel="noopener"><i class="ri-whatsapp-line"></i>Get a quote</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-img" data-img="src\assets\landing page.jpg"><i class="ri-layout-masonry-fill"></i></div>
+              <div class="card-body">
+                <h3>Elementor landing page</h3>
+                <p class="price"><span>Price range</span><strong>$30 – $100</strong></p>
+                <p class="tag"><i class="ri-price-tag-3-line"></i>Your exact price depends on the project. Message me
+                  for a quote.</p>
+                <a class="btn btn-primary"
+                  href="https://wa.me/923208208748?text=Hi%20Abdulahad%2C%20I%27m%20interested%20in%20an%20Elementor%20landing%20page.%20Can%20you%20give%20me%20a%20quote%3F"
+                  target="_blank" rel="noopener"><i class="ri-whatsapp-line"></i>Get a quote</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-img" data-img="src\assets\responsive.jpg"><i class="ri-smartphone-fill"></i></div>
+              <div class="card-body">
+                <h3>Mobile-friendly fixes</h3>
+                <p class="price"><span>Price range</span><strong>$20 – $60</strong></p>
+                <p class="tag"><i class="ri-price-tag-3-line"></i>Your exact price depends on the project. Message me
+                  for a quote.</p>
+                <a class="btn btn-primary"
+                  href="https://wa.me/923208208748?text=Hi%20Abdulahad%2C%20I%27m%20interested%20in%20mobile-friendly%20fixes%20for%20my%20website.%20Can%20you%20give%20me%20a%20quote%3F"
+                  target="_blank" rel="noopener"><i class="ri-whatsapp-line"></i>Get a quote</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-img" data-img="src\assets\speed.jpg"><i class="ri-speed-up-fill"></i></div>
+              <div class="card-body">
+                <h3>Speed optimization</h3>
+                <p class="price"><span>Price range</span><strong>$25 – $80</strong></p>
+                <p class="tag"><i class="ri-price-tag-3-line"></i>Your exact price depends on the project. Message me
+                  for a quote.</p>
+                <a class="btn btn-primary"
+                  href="https://wa.me/923208208748?text=Hi%20Abdulahad%2C%20I%27m%20interested%20in%20speed%20optimization.%20Can%20you%20give%20me%20a%20quote%3F"
+                  target="_blank" rel="noopener"><i class="ri-whatsapp-line"></i>Get a quote</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-img" data-img="src\assets\seo.jpg"><i class="ri-search-eye-fill"></i></div>
+              <div class="card-body">
+                <h3>On-page SEO</h3>
+                <p class="price"><span>Price range</span><strong>$30 – $100</strong></p>
+                <p class="tag"><i class="ri-price-tag-3-line"></i>Your exact price depends on the project. Message me
+                  for a quote.</p>
+                <a class="btn btn-primary"
+                  href="https://wa.me/923208208748?text=Hi%20Abdulahad%2C%20I%27m%20interested%20in%20on-page%20SEO.%20Can%20you%20give%20me%20a%20quote%3F"
+                  target="_blank" rel="noopener"><i class="ri-whatsapp-line"></i>Get a quote</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-img" data-img="src\assets\redesign.jpg"><i class="ri-line-chart-fill"></i></div>
+              <div class="card-body">
+                <h3>Website redesign</h3>
+                <p class="price"><span>Price range</span><strong>$60 – $200</strong></p>
+                <p class="tag"><i class="ri-price-tag-3-line"></i>Your exact price depends on the project. Message me
+                  for a quote.</p>
+                <a class="btn btn-primary"
+                  href="https://wa.me/923208208748?text=Hi%20Abdulahad%2C%20I%27m%20interested%20in%20a%20website%20redesign.%20Can%20you%20give%20me%20a%20quote%3F"
+                  target="_blank" rel="noopener"><i class="ri-whatsapp-line"></i>Get a quote</a>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PORTFOLIO ============ -->
+      <section class="section" id="portfolio">
+        <div class="section-inner">
+          <h2>Portfolio</h2>
+          <p class="section-intro">Websites I have built for real clients.</p>
+          <div class="cards">
+
+            <article class="card">
+              <div class="card-img" data-img="src\assets\Car Towing Riyadh   24 7 Emergency Tow Truck Near Me (1).png"><i class="ri-global-line"></i></div>
+              <div class="card-body">
+                <h3>Riyadh Car Towing</h3>
+                <p>A WordPress website for a car towing service in Riyadh. I built the Home, About, Contact and Services
+                  pages, plus a page for each individual service.</p>
+                <ul class="tags">
+                  <li>WordPress</li>
+                  <li>Elementor</li>
+                </ul>
+                <a class="btn" href="https://riyadhcartowing.com" target="_blank" rel="noopener"><i
+                    class="ri-external-link-line"></i>Visit website</a>
+              </div>
+            </article>
+
+            <article class="card card-empty">
+              <h3>Your project could be next</h3>
+              <p>Tell me what you need and I will tell you how I would build it.</p>
+              <a class="btn btn-primary"
+                href="https://wa.me/923208208748?text=Hi%20Abdulahad%2C%20I%20have%20a%20project%20in%20mind.%20Can%20we%20talk%3F"
+                target="_blank" rel="noopener"><i class="ri-whatsapp-line"></i>Start a project</a>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ABOUT (tabs + photo) ============ -->
+      <section class="section" id="about">
+        <div class="section-inner">
+          <h2>About me</h2>
+          <div class="about-grid">
+
+            <figure class="about-photo">
+              <!-- Apni photo: data-img="" mein link daal do -->
+              <div class="photo" data-img="" role="img" aria-label="Photo of Abdulahad"></div>
+              <figcaption><strong>Abdulahad</strong><br>Faisalabad, Pakistan</figcaption>
+            </figure>
+
+            <div class="tabs">
+              <div class="tablist" role="tablist" aria-label="About me">
+                <button class="tab" role="tab" id="tab-intro" aria-controls="panel-intro" aria-selected="true"
+                  tabindex="0" type="button">About</button>
+                <button class="tab" role="tab" id="tab-skills" aria-controls="panel-skills" aria-selected="false"
+                  tabindex="-1" type="button">Skills</button>
+                <button class="tab" role="tab" id="tab-experience" aria-controls="panel-experience"
+                  aria-selected="false" tabindex="-1" type="button">Experience</button>
+                <button class="tab" role="tab" id="tab-learning" aria-controls="panel-learning" aria-selected="false"
+                  tabindex="-1" type="button">Learning</button>
+                <button class="tab" role="tab" id="tab-process" aria-controls="panel-process" aria-selected="false"
+                  tabindex="-1" type="button">How I work</button>
+              </div>
+
+              <div class="tabpanel" role="tabpanel" id="panel-intro" aria-labelledby="tab-intro">
+                <p class="lead">I'm Abdulahad, a freelance WordPress developer and designer based in Faisalabad,
+                  Pakistan. I have been building websites for nearly a year, and I focus on sites that are quick, simple
+                  to use and set up properly for search.</p>
+                <p class="lead">I also run a YouTube channel called Haad, with tutorials, reviews and entertainment.</p>
+              </div>
+
+              <div class="tabpanel" role="tabpanel" id="panel-skills" aria-labelledby="tab-skills" hidden>
+                <ul class="rows">
+                  <li>
+                    <h3>Building</h3>
+                    <p>WordPress, Elementor Pro, HTML and CSS</p>
+                  </li>
+                  <li>
+                    <h3>Quality</h3>
+                    <p>Responsive design, Core Web Vitals, on-page SEO</p>
+                  </li>
+                  <li>
+                    <h3>Design</h3>
+                    <p>Conversion-focused UI and UX</p>
+                  </li>
+                  <li>
+                    <h3>Learning now</h3>
+                    <p>JavaScript and the MERN stack</p>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="tabpanel" role="tabpanel" id="panel-experience" aria-labelledby="tab-experience" hidden>
+                <ul class="timeline">
+                  <li>
+                    <h3>Freelance WordPress developer and designer</h3>
+                    <p class="when">Nearly 1 year</p>
+                    <ul>
+                      <li>Build business websites with WordPress and Elementor Pro.</li>
+                      <li>Optimize pages for Core Web Vitals. Lighter sites usually score 90+ on mobile PageSpeed.</li>
+                      <li>Set up on-page SEO so search engines understand each page.</li>
+                    </ul>
+                  </li>
+                  <li>
+                    <h3>Riyadh Car Towing</h3>
+                    <p class="when">Client project</p>
+                    <ul>
+                      <li>Built the Home, About, Contact and Services pages, and a page for each individual service.
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="tabpanel" role="tabpanel" id="panel-learning" aria-labelledby="tab-learning" hidden>
+                <ul class="timeline">
+                  <li>
+                    <h3>Web development course at IDM</h3>
+                    <p class="when">Foundation</p>
+                  </li>
+                  <li>
+                    <h3>Self-study in JavaScript</h3>
+                    <p class="when">Ongoing</p>
+                    <ul>
+                      <li>Front-end practice builds and GSAP animation projects.</li>
+                    </ul>
+                  </li>
+                  <li>
+                    <h3>MERN stack</h3>
+                    <p class="when">Next step</p>
+                    <ul>
+                      <li>MongoDB, Express, React and Node.js, to become a full-stack developer.</li>
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="tabpanel" role="tabpanel" id="panel-process" aria-labelledby="tab-process" hidden>
+                <ol class="steps">
+                  <li>
+                    <div>
+                      <h3>You message me</h3>
+                      <p>Tell me about your business and what you need.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <div>
+                      <h3>I send a quote</h3>
+                      <p>You get a price and a timeline based on your project.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <div>
+                      <h3>I build your site</h3>
+                      <p>I design and build it on WordPress, then share it for your feedback.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <div>
+                      <h3>We launch</h3>
+                      <p>I finish the final details and put your site live.</p>
+                    </div>
+                  </li>
+                </ol>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section class="section" id="contact">
+        <div class="section-inner">
+          <h2>Contact</h2>
+          <p class="section-intro">Tell me about your project. WhatsApp is the fastest way to reach me.</p>
+          <div class="contact-grid">
+            <ul class="contact-list">
+              <li><i class="ri-whatsapp-fill"></i>
+                <div>
+                  <h3>WhatsApp</h3>
+                  <p><a href="https://wa.me/923208208748" target="_blank" rel="noopener">+92 320 8208748</a></p>
+                </div>
+              </li>
+              <li><i class="ri-mail-fill"></i>
+                <div>
+                  <h3>Email</h3>
+                  <p><a href="mailto:linkabdulahd@gmail.com">linkabdulahd@gmail.com</a></p>
+                </div>
+              </li>
+              <li><i class="ri-time-fill"></i>
+                <div>
+                  <h3>Working hours</h3>
+                  <p>Monday to Saturday, 10am to 7pm (Pakistan time)</p>
+                </div>
+              </li>
+              <li><i class="ri-map-pin-fill"></i>
+                <div>
+                  <h3>Location</h3>
+                  <p>Faisalabad, Punjab, Pakistan</p>
+                </div>
+              </li>
+            </ul>
+            <div class="online">
+              <h3>Find me online</h3>
+              <ul class="link-list">
+                <li><a href="https://www.linkedin.com/in/abdul-ahad-asif" target="_blank" rel="noopener"><i
+                      class="ri-linkedin-box-fill"></i>LinkedIn</a></li>
+                <li><a href="https://www.fiverr.com/freelancerhaad" target="_blank" rel="noopener"><i
+                      class="ri-store-2-fill"></i>Fiverr</a></li>
+                <li><a href="https://www.freelancer.com/u/abdulahad369" target="_blank" rel="noopener"><i
+                      class="ri-briefcase-fill"></i>Freelancer.com</a></li>
+                <li><a href="https://github.com/Abdulahad07777" target="_blank" rel="noopener"><i
+                      class="ri-github-fill"></i>GitHub</a></li>
+                <li><a href="https://www.youtube.com/@inzaghi-369" target="_blank" rel="noopener"><i
+                      class="ri-youtube-fill"></i>YouTube</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FOOTER ============ -->
+      <footer class="footer">
+        <div class="footer-inner">
+          <div class="footer-brand">
+            <h3>Abdulahad</h3>
+            <p>Freelance WordPress developer and designer in Faisalabad, Pakistan.</p>
+          </div>
+          <nav aria-label="Footer">
+            <h3>Sections</h3>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#portfolio">Portfolio</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
+          <div>
+            <h3>Get in touch</h3>
+            <ul>
+              <li><a href="https://wa.me/923208208748" target="_blank" rel="noopener">WhatsApp</a></li>
+              <li><a href="mailto:linkabdulahd@gmail.com">Email</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="copyright">© 2026 Abdulahad. All rights reserved.</p>
+      </footer>
+
+    </main>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
